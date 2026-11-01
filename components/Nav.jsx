@@ -11,7 +11,7 @@ export default function Nav() {
       <nav>
         <a href="#services">Programs</a>
         <a href="#about">Our hub</a>
-        <a href="#voices">Parents</a>
+        <a href="#contact">Visit</a>
         <a href={`tel:${PHONE}`} className="btn btn-sm">Call {PHONE}</a>
       </nav>
       <motion.i className="progress" style={{ scaleX: w }} />
