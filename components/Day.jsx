@@ -16,7 +16,7 @@ export default function Day() {
     return () => ctx.revert();
   }, []);
   return (
-    <section ref={root} className="section day">
+    <section id="day" ref={root} className="section day">
       <span className="hand note">a peek inside</span>
       <h2>A day at Sunshine</h2>
       <p className="day-disclaimer">Illustrative rhythm — ask us for today’s schedule when you visit.</p>

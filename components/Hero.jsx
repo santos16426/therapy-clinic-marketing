@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Magnetic } from "./Magnetic";
+import TrackedLink from "./TrackedLink";
 
 const Hero3D = dynamic(() => import("./Hero3D"), { ssr: false });
 
@@ -92,9 +93,13 @@ export default function Hero() {
         </p>
         <div className="hero-fade row">
           <Magnetic>
-            <a href="#services" className="btn">
+            <TrackedLink
+              href="#services"
+              className="btn"
+              events={[["cta_click", { cta_id: "hero_programs" }]]}
+            >
               Meet our programs
-            </a>
+            </TrackedLink>
           </Magnetic>
           <span className="hand aside">or just say hi ↴</span>
         </div>

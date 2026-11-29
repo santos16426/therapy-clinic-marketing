@@ -4,7 +4,7 @@ import { WHY } from "@/lib/data";
 
 export default function Difference() {
   return (
-    <section className="section why">
+    <section id="difference" className="section why">
       <span className="hand note">why families stay</span>
       <h2>The Sunshine difference</h2>
       <ol>
